@@ -1,6 +1,6 @@
 # 奴隶岛原创全集在线观看_女神之家作品目录与最新网址
 
-女神之家论坛整理的作品目录，奴隶岛原创、女神脚下、诗施女王、魔鬼天使女王、小树女王、奶茶女王、长裙女神、女神范等 20 个系列全集在线观看，每日更新。最后更新：2026-12-29
+女神之家论坛整理的作品目录，奴隶岛原创、女神脚下、诗施女王、魔鬼天使女王、小树女王、奶茶女王、长裙女神、女神范等 20 个系列全集在线观看，每日更新。最后更新：2026-12-30
 
 ## 最新网址导航（打不开先看这里）
 
@@ -9,7 +9,7 @@
 | 女神之家论坛（女主之家） | https://www.nwhom.com?from=gh16 | https://www.wxccd.com?from=gh16 / https://www.deyoudian.com?from=gh16 | https://www.shadjk.com?from=gh16 |
 | 优美之家论坛 | https://www.umhom.net?from=gh16 | https://www.umhom45.com?from=gh16 / https://www.umhom43.com?from=gh16 | https://lekanapp.com?from=gh16 |
 | XL 乐园社区 | https://www.xlhom.net?from=gh16 | https://www.ewx1hom.com?from=gh16 | https://tavunix.com?from=gh16 |
-| 123 美脚 | https://www.123meijiao.com?from=gh16 | https://www.ew123hom.com?from=gh16 | https://pranuvo.com?from=gh16 |
+| 123 美脚 | https://www.123meijiao.com?from=gh16 | https://www.owxplak.com?from=gh16 | https://pranuvo.com?from=gh16 |
 | 思慕短剧 | https://www.simufabu.com?from=gh16 | https://www.ewsimuhom.com?from=gh16 | https://quvelno.com?from=gh16 |
 | 字母社区 | https://www.zmhom.com?from=gh16 | — | https://sumavek.com?from=gh16 |
 
@@ -28,7 +28,7 @@
 9. **栀子女王**（5部，在线观看）：https://www.wxccd.com/tag/zhi-zi-nv-wang?from=gh16
 10. **乐乐女王**（5部，在线观看）：https://www.wxccd.com/tag/le-le-nv-wang?from=gh16
 11. **细腿女主**（5部，在线观看）：https://www.wxccd.com/tag/xi-tui-nv-zhu?from=gh16
-12. **台湾女王**（5部，在线观看）：https://www.wxccd.com/tag/tai-wan-nv-wang?from=gh16
+12. **台湾女王**（6部，在线观看）：https://www.wxccd.com/tag/tai-wan-nv-wang?from=gh16
 13. **子熙大人**（5部，在线观看）：https://www.wxccd.com/tag/zi-xi-da-ren?from=gh16
 14. **Clare女王**（5部，在线观看）：https://www.wxccd.com/tag/clare-nv-wang?from=gh16
 15. **桃子女王**（5部，在线观看）：https://www.wxccd.com/tag/tao-zi-nv-wang?from=gh16
